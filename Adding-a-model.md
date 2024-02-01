@@ -22,3 +22,22 @@ In pack.mcmeta we should write something like that<br>
 <br>In the texture one we should create a subfolder entity.
 <br> The resource pack structure is done!
 # Exporting blockbench model into the resource pack
+First of all lets export the **model** itself (set of cubes and bones) into a .geo.json file.<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/fe1499c5-104b-415b-9316-501765f0ee7d)
+<br>And we will export it into the assets/geo folder.
+<br>
+<br>The next thing is the **texture**.
+<br>We can right click it and select Show in File Explorer, and it will show us where the texture is located.<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/c321ed75-3c9f-4770-ab7e-d9679161013f)
+<br>You just need to copy it into the assets/textures/entity.
+<br><br>Finally, we need to move the **animation file** to the assets/animations folder
+<br>You can find it by right clicking one of the animations and selecting Properties<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/e689dcda-97e2-4b73-a9a7-d2a815de3c73)
+<br>And here you will see the path to the animation file.<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/f0b5235a-4cac-47b8-afcc-ffb7df8a9aba)
+<br>So you just need to copy this file into the assets/animations folder.
+# Packing and testing
+Now you just need to compress assets and pack.mcmeta into a .zip file<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/19f0efbb-a0cc-408d-914e-d5d4f47b219d)
+<br>Now put the .zip file into the .minecraft/resourcepacks folder and select it in the Minecraft resource pack menu<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/056be25c-e10c-4080-b3fe-a31ea7ffa1fd)
