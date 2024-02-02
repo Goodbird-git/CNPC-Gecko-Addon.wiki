@@ -45,4 +45,7 @@ Now you just need to compress assets and pack.mcmeta into a .zip file<br>
 <br><br>
 Congratulations!
 <br>You have added your blockbench model to minecraft! 
-<br>Now you will be able to select the model, the animation and the texture using the "Common use".
+<br>Now you will be able to select the model, the animation and the texture using the "Common use".<br>
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/2ae0c556-6558-44b3-88ca-c18f22545ffb)
+<br>Here is the example resource pack we made in that tutorial<br>
+[MyResourcePack.zip](https://github.com/Goodbird-git/CNPC-Gecko-Addon/files/14135552/MyResourcePack.zip)
