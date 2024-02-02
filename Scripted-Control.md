@@ -32,3 +32,5 @@ public void syncAnimationsFor(IPlayer player, AnimationBuilder builder);
 
 public void syncAnimationsForAll(AnimationBuilder builder);
 ```
+# Usage example
+Comming soon
