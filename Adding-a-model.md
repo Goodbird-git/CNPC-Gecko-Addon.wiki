@@ -1,7 +1,7 @@
 # Goal
 Let's suppose that we have a Geckolib Model in blockbench and we would like to use it on our NPC.
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/0ee7bf59-7a39-45d6-8a35-d2a5d6150f0c)
-# Creating a resource pack
+# Creating a resource pack (1.16.5)
 Let's create a resource pack.<br>
 First we need to create a folder with pack.mcmeta file and assets folder.<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/7dfe0a6f-dd01-46c2-af53-fdc637aebffd)
@@ -15,14 +15,13 @@ In pack.mcmeta we should write something like that<br>
   }
 }
 ```
-<br>Pack format should be 6 for 1.16.5 and 8 for 1.18.2
 <br>In assets we need to create a folder with our resource pack name, in my case it's geckomodels.
 <br>And that folder will have three folders in it<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/7b382f11-cc9f-4ba0-8e7d-35c9dcb5fcdd)
 <br>The first will contain animations, the second is for models and the third is for textures.
 <br>In the texture one we should create a subfolder entity.
 <br> The resource pack structure is done!
-# Exporting blockbench model into the resource pack
+# Exporting blockbench model
 First of all lets export the **model** itself (set of cubes and bones) into a .geo.json file.<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/fe1499c5-104b-415b-9316-501765f0ee7d)
 <br>And we will export it into the assets/geckomodels/geo folder.
@@ -37,6 +36,17 @@ First of all lets export the **model** itself (set of cubes and bones) into a .g
 <br>And here you will see the path to the animation file.<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/f0b5235a-4cac-47b8-afcc-ffb7df8a9aba)
 <br>So you just need to copy this file into the assets/geckomodels/animations folder.
+# Putting models into a mod (1.12.2 or 1.18.2)
+Mods are distributed as .jar files which are based on .zip format. This means that you can unpack the mod as a regular .zip file.<br>
+You need to 
+- Extract geckolib jar file
+- Put your .geo.json model file into assets/geckolib3/geo
+- Put your .json animation file into assets/geckolib3/animations
+- Put your texture file into assets/geckolib3/textures/model/entity
+- Pack everything back as a **.zip** archive
+### WARNINGS:
+- If you compress the mod back into a .rar or .7z or some other format, it will not work
+- While packing, you should select all of the mod component folders (assets, META-INF, software, ...), and not the top level geckolib-forge-*** folder
 # Packing and testing
 Now you just need to compress assets and pack.mcmeta into a .zip file<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/19f0efbb-a0cc-408d-914e-d5d4f47b219d)
