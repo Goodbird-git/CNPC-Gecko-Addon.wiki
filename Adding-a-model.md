@@ -48,6 +48,7 @@ You need to
 ### WARNINGS:
 - If you compress the mod back into a .rar or .7z or some other format, it will not work
 - While packing, you should select all of the mod component folders (assets, META-INF, software, ...), and not the top level geckolib-forge-*** folder
+- Don't leave the extracted geckolib folder in the mod folder. Remove it after repacking as it will cause crashes
 # Packing and testing
 Now you just need to compress assets and pack.mcmeta into a .zip file<br>
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/19f0efbb-a0cc-408d-914e-d5d4f47b219d)
