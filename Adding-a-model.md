@@ -43,7 +43,8 @@ You need to
 - Put your .geo.json model file into assets/geckolib3/geo
 - Put your .json animation file into assets/geckolib3/animations
 - Put your texture file into assets/geckolib3/textures/model/entity
-- Pack everything back as a **.zip** archive
+- Pack everything back as a **.zip** file
+- Rename it to .jar file ignoring the warning
 ### WARNINGS:
 - If you compress the mod back into a .rar or .7z or some other format, it will not work
 - While packing, you should select all of the mod component folders (assets, META-INF, software, ...), and not the top level geckolib-forge-*** folder
