@@ -30,4 +30,7 @@ function init(event) { //We set all of the model properties in the init
     event.block.setRotation(180,135,0) //And we rotate the block 180 degrees around the X axis (flip the model upside down) and 135 degrees around Y axis
     event.block.setScale(0.5,0.5,0.5) //We set the scale of the bat to 0.5 so it matches the scale of the cave
 }
-```
+```  
+And as a result we get  
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/1635ff82-b54b-4e1f-bf1f-4bf7169fd027)
+
