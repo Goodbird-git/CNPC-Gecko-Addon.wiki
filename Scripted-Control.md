@@ -17,3 +17,17 @@ And for the IBlockScripted there is a method for setting its idle animation
 ```java
 public void setGeckoIdleAnimation(String animation);
 ```
+For the scripted blocks you can also use setRotation and setScale, provided by CNPC itself.  
+# Scripted Block Example
+Let's make a nice decoration for your caves. We will use an example bat model for that.  
+```js
+function init(event) { //We set all of the model properties in the init
+    var geckoAnimatable = event.block //We save the block into a geckoAnimatable variable
+    geckoAnimatable.setGeckoModel("geckolib3:geo/bat.geo.json") //We set the model
+    geckoAnimatable.setGeckoTexture( "geckolib3:textures/model/entity/bat.png") //We set the texture
+    geckoAnimatable.setGeckoAnimationFile("geckolib3:animations/bat.animation.json") //We set the animation file
+    geckoAnimatable.setGeckoIdleAnimation("animation.bat.idle") //We set the idle animation
+    event.block.setRotation(180,135,0) //And we rotate the block 180 degrees around the X axis (flip the model upside down) and 135 degrees around Y axis
+    event.block.setScale(0.5,0.5,0.5) //We set the scale of the bat to 0.5 so it matches the scale of the cave
+}
+```
