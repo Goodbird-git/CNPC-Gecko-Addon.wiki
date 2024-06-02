@@ -8,3 +8,5 @@ Let's look a bit closer on all of the settings available here
 ### Head Bone Name
 Sometimes you want your mob to have a head, which is rotating separately from the body (like in regular CNPC).  
 Your model consists of bones, grouping cubes and other bones. So you can select the name of the bone, which is supposed to be the head of the model, and it will rotate as a head.
+### Transition Length
+Usually you want your animations to smoothly transition from one to another and Geckolib provides this feature. When a new animation is activated, the model will smoothly transition from the previous state to the beginning state of the new animation. And here you can select the number of ticks it will take the model to move from one animation to another. The more ticks you set, the longer it will take the model to change the animation, the more smooth transition will be.
