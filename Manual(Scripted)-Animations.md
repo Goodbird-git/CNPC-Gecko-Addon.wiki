@@ -26,7 +26,7 @@ builder.playOnce("anim1").playOnce("anim2").playOnce("anim3").loop("anim4") ...
 ```java
 public AnimationBuilder createAnimBuilder();
 ```
-ICustomNpc:
+ICustomNpc, IBlockScripted:
 ```java
 public void syncAnimationsFor(IPlayer player, AnimationBuilder builder);
 
