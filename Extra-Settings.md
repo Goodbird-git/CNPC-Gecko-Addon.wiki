@@ -1,0 +1,10 @@
+# Extras 
+There are some extra settings for the geckolib model you can change    
+You can click on the "Extras" button it the CNPC model settings GUI  
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/a26ee7cf-3af5-47bc-a124-7b9308857918)  
+And you will see the GUI with extra settings for your geckolib model
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/02644a7f-92b9-494e-b309-f75ad88cdf80)  
+Let's look a bit closer on all of the settings available here  
+### Head Bone Name
+Sometimes you want your mob to have a head, which is rotating separately from the body (like in regular CNPC).  
+Your model consists of bones, grouping cubes and other bones. So you can select the name of the bone, which is supposed to be the head of the model, and it will rotate as a head.
