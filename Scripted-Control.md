@@ -33,4 +33,15 @@ function init(event) { //We set all of the model properties in the init
 ```  
 And as a result we get  
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/1635ff82-b54b-4e1f-bf1f-4bf7169fd027)
-
+# Npc Example
+Because of the unified interface, you can work with the custom-modeled npcs just like with the custom-modeled scripted blocks, except you can not use the block-specific methods like setRotation and setScale. 
+```js
+function init(event) { //We set all of the model properties in the init
+    var geckoAnimatable = event.npc //We save the block into a geckoAnimatable variable
+    geckoAnimatable.setGeckoModel("geckolib3:geo/bat.geo.json") //We set the model
+    geckoAnimatable.setGeckoTexture( "geckolib3:textures/model/entity/bat.png") //We set the texture
+    geckoAnimatable.setGeckoAnimationFile("geckolib3:animations/bat.animation.json") //We set the animation file
+    geckoAnimatable.setGeckoIdleAnimation("animation.bat.idle") //We set the idle animation
+}
+```  
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/3e898fee-b855-40ec-8407-faafe6feb849)
