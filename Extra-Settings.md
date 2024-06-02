@@ -14,4 +14,7 @@ Usually you want your animations to smoothly transition from one to another and 
 ### Hitbox settings
 Every entity has its own hitbox. It is the area in which you can hit the mob, and also the area which will trigger the rendering of an entity if visible. By default, geckolib modeled npcs have a hitbox which is 0.7 blocks wide and 2.0 block tall. But for some of your models you want hitboxes of very special sizes. You can select the width and the height of your hitbox in blocks and perfectly tweak the hitbox size.  
 ![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/4c7dcb3c-e5a9-4c4c-b786-0a075a60e65d)
-
+### Hurt tint
+In minecraft when you hit a mob, it turns red for a half of a second. Usually you don't want this for your nice looking geckolib models. But sometimes you might want to save the vanilla-style hurt tint. You can select whether you want the model to use hurt tint or not by clicking on the "Enable Hurt Tint" button.  
+![image](https://github.com/Goodbird-git/CNPC-Gecko-Addon/assets/80464896/5992ff84-097a-4164-aa9e-48c28ee7c7e8)
+ 
