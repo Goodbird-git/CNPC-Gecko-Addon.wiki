@@ -80,7 +80,7 @@ Making an NPC wave his hand when interacted
 ```js
 function interact(event){ //The script should be performed during interact
     var builder = event.API.createAnimBuilder() //We create an animation builder
-    builder.thenPlay("animation.custom_model.wave") //We add a wave animation into it
+    builder.thenPlay("wave") //We add a wave animation into it
     event.npc.syncAnimationsFor(event.player, builder) //We synchronise the animation for the player, who interacted with the npc
 }
 ```
