@@ -50,7 +50,7 @@ public class RawAnimation {
 
     public RawAnimation thenPlay(String animationName);
 
-    public RawAnimationr thenLoop(String animationName);
+    public RawAnimation thenLoop(String animationName);
 
     public RawAnimation thenPlayAndHold(String animationName);
 
